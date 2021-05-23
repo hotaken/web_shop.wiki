@@ -1,0 +1,82 @@
+    web_shop
+    │   .editorconfig - настройки редактора(необходим vscode extension - EditorConfig for VS Code https://marketplace.visualstudio.com/items?itemName=EditorConfig.EditorConfig)
+    │   .eslintrc - настройки линтера eslint
+    │   .gitattributes - настройки гита (окончания строк LF)
+    │   .gitignore - исключения гита
+    │   package-lock.json
+    │   package.json - информация о пакетах для nodejs
+    │   prettier.config.js - настройки Prettier
+    │   README.md
+    │   tsconfig.json - настройки typescript
+    │ 
+    ├───node_modules - nodejs package
+    │ 
+    ├───dump - не используемые файлы
+    │       App.css
+    │       App.test.tsx
+    │       logo.svg
+    │           
+    ├───public - скелет страницы( тут ничего менять не надо:) )
+    │       favicon.ico
+    │       index.html
+    │       logo192.png
+    │       logo512.png
+    │       manifest.json
+    │       robots.txt
+    │       
+    └───src - код приложения
+        │   App.tsx - компонент приложения с Layout-ом
+        │   global.d.ts - для redux extension
+        │   index.css
+        │   index.tsx - основной компонент страницы, в нем оборачиваем приложение провайдерами(темы, роутинга и тд)
+        │   react-app-env.d.ts
+        │   reportWebVitals.ts
+        │   setupTests.ts
+        │   
+        ├───common
+        │       constants.ts - вынесенные константы
+        │       
+        ├───components
+        │   ├───Burger
+        │   │   │   Burger.tsx - компонент бургера
+        │   │   │   
+        │   │   └───Ingredients - компоненты ингредиентов
+        │   │           Bacon.tsx
+        │   │           Bread.tsx
+        │   │           Cheese.tsx
+        │   │           Cucumber.tsx
+        │   │           
+        │   ├───Footer
+        │   │       Footer.tsx - компонент футера
+        │   │       
+        │   ├───Header
+        │   │       Header.tsx - компонент хедера
+        │   │       
+        │   └───Orders
+        │           Order.tsx - компонент заказа
+        │           Orders.tsx - компонент списка заказов
+        │           OrdersConfirmation.tsx - компонент формы подтверждения заказа
+        │           
+        ├───containers
+        │       BurgerContainer.tsx - компонент-контейнер для сборки бургера
+        │       
+        ├───HOC
+        │   └───Layout
+        │           Layout.tsx - компонент, определяющий хедер, основную часть и футер
+        │           
+        ├───hooks
+        │       useLocalStorage.tsx - хук для локального хранилища(не используется)
+        │       
+        ├───Routes - вкладки сайта
+        │       basket.tsx
+        │       home.tsx
+        │       index.tsx - мапим все вкладки
+        │       
+        ├───store - код для redux хранилища
+        │       index.ts - собираем хранилище
+        │       ingredients.ts
+        │       orders.ts
+        │       
+        └───utils 
+                localStorage.ts - функции для сохранения в локальное хранилище из redux и получения из него информации, опять же, для redux
+                
