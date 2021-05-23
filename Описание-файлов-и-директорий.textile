@@ -1,4 +1,4 @@
-# web_shop
+web_shop
 │   .editorconfig - настройки редактора(необходим vscode extension - EditorConfig for VS Code https://marketplace.visualstudio.com/items?itemName=EditorConfig.EditorConfig)
 │   .eslintrc - настройки линтера eslint
 │   .gitattributes - настройки гита (окончания строк LF)
