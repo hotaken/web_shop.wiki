@@ -1,8 +1,5 @@
-    web_shop
-    │   .editorconfig - настройки редактора(необходим vscode extension - EditorConfig for VS Code https://marketplace.visualstudio.com/items?itemName=EditorConfig.EditorConfig)
+    client
     │   .eslintrc - настройки линтера eslint
-    │   .gitattributes - настройки гита (окончания строк LF)
-    │   .gitignore - исключения гита
     │   package-lock.json
     │   package.json - информация о пакетах для nodejs
     │   prettier.config.js - настройки Prettier
@@ -52,11 +49,13 @@
         │   ├───Header
         │   │       Header.tsx - компонент хедера
         │   │       
-        │   └───Orders
-        │           Order.tsx - компонент заказа
-        │           Orders.tsx - компонент списка заказов
-        │           OrdersConfirmation.tsx - компонент формы подтверждения заказа
-        │           
+        │   ├───Orders
+        │   │       Order.tsx - компонент заказа
+        │   │       Orders.tsx - компонент списка заказов
+        │   │       OrdersConfirmation.tsx - компонент формы подтверждения заказа
+        │   |
+        │   └───AboutUS
+        |           AboutUs.tsx - компонент страницы about us
         ├───containers
         │       BurgerContainer.tsx - компонент-контейнер для сборки бургера
         │       
@@ -67,10 +66,9 @@
         ├───hooks
         │       useLocalStorage.tsx - хук для локального хранилища(не используется)
         │       
-        ├───Routes - вкладки сайта
-        │       basket.tsx
-        │       home.tsx
-        │       index.tsx - мапим все вкладки
+        ├───Routes - страницы сайта
+        │       На 1 путь - 1 файл
+        │       index.tsx - мапим все пути
         │       
         ├───store - код для redux хранилища
         │       index.ts - собираем хранилище
